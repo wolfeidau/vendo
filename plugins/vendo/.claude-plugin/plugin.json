@@ -1,0 +1,10 @@
+{
+  "name": "vendo",
+  "version": "0.1.0",
+  "description": "Code review skills: deep-review for read-only reviews, and bot-review to post PR reviews and fixes as a GitHub App bot via vendo.",
+  "author": { "name": "Mark Wolfe" },
+  "homepage": "https://github.com/wolfeidau/vendo",
+  "repository": "https://github.com/wolfeidau/vendo",
+  "license": "Apache-2.0",
+  "keywords": ["code-review", "github", "github-app", "pull-request"]
+}
