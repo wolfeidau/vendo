@@ -1,0 +1,15 @@
+{
+  "name": "vendo",
+  "owner": {
+    "name": "Mark Wolfe"
+  },
+  "description": "Claude Code plugins for vendo: code review skills that act as a GitHub App bot.",
+  "plugins": [
+    {
+      "name": "vendo",
+      "source": "./plugins/vendo",
+      "description": "Code review skills: deep-review for read-only reviews, and bot-review to post PR reviews and fixes as a GitHub App bot via vendo.",
+      "version": "0.1.0"
+    }
+  ]
+}

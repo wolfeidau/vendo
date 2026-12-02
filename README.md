@@ -170,6 +170,19 @@ profiles:
 
 Use `key_file` instead of `key_ref` to load a local PEM file. Use `--api-url` (`VENDO_API_URL` or `api_url`) to target GitHub Enterprise Server or a local test server.
 
+## Claude Code plugin
+
+The `vendo` plugin bundles two review skills:
+
+- `/vendo:deep-review [branch | PR# | commit-range | path]`: read-only, detailed review of a change.
+- `/vendo:bot-review <PR#> [fix] [approve]`: reviews a PR in an isolated worktree, then posts the review, approves, and optionally pushes fixes as the GitHub App bot through `vendo exec`.
+
+```sh
+/plugin install vendo --marketplace wolfeidau/vendo
+```
+
+On older Claude Code versions, run `/plugin marketplace add wolfeidau/vendo` then `/plugin install vendo@vendo`.
+
 ## Good to know
 
 - Approvals from a GitHub App with `pull_requests: write` count toward standard "Require approvals" branch protection rules, but GitHub Apps cannot be listed in `CODEOWNERS`.
