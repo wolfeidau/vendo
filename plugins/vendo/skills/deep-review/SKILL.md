@@ -25,7 +25,7 @@ If no scope is given, review the current branch against its base branch (`git me
    - Dead code, untidiness, and stale artifacts
    - Unnecessary complexity or missed refactoring opportunities
    - Problems or ambiguities in the original specification exposed by the implementation
-4. Validate suspected issues with repository evidence or focused, non-mutating checks. Do not present unsupported speculation as a finding.
+4. Validate suspected issues with repository evidence or focused, non-mutating checks. Do not present unsupported speculation as a finding. Make temporary edits (such as mutation tests or probe tests) only when the caller provides a disposable worktree, and revert them before reporting.
 5. For material architecture claims that depend on external standards or established patterns, consult primary authoritative sources and link them. Distinguish documented facts, repository evidence, and project-specific judgment.
 
 ## Output
