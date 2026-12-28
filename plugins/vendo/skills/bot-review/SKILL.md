@@ -89,7 +89,8 @@ Invoke the `vendo:deep-review` skill with the scope `origin/$BASE_REF...HEAD in 
 A finding is something that should change before this PR merges. There is no blocking or non-blocking split.
 
 - Drop nits: style, naming, wording, or anything not worth holding the PR for.
-- Existing problems are findings only if the PR introduces them, makes them worse or claims to fix them. List others in chat as possible follow-ups, not on the PR. Raise a serious security or data-loss problem with the user straight away.
+- Post every confirmed defect in what the PR adds or changes as a finding, including edge cases, missing limits, and mismatches with the PR's own spec or docs. Low likelihood, or a fix that also needs a spec change, does not make it a follow-up.
+- Existing problems are findings only if the PR makes them worse or claims to fix them. List others in chat as possible follow-ups, not on the PR. Before listing a follow-up, check that the problem exists on the base branch or that the work is outside the PR's scope; otherwise it is a finding. Raise a serious security or data-loss problem with the user straight away.
 - Confirm each finding with evidence before posting it. Before suggesting a fix, check that it does not break something else, since round 2 does not review again.
 
 ## 4. Post the review (round 1)
@@ -184,6 +185,6 @@ Report:
 
 - The round, the review URL and event.
 - In round 2: each finding as done, declined or open.
-- Follow-ups kept off the PR.
+- Follow-ups kept off the PR, each with why it is not a finding (already on the base branch, or outside the PR's scope).
 - In `fix` mode: the pushed commit SHAs, the findings left unfixed and why, and the verification result.
 - If the user has `HEAD_REF` checked out locally, remind them to run `git pull --rebase` before pushing again.
